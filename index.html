@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Candy Progress Bar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Progress Bar</h1>
+
+    <div class="candy-progress-container">
+      <div class="candy-progress-bar" id="progressBar" style="width: 70%;">
+        <span class="candy-gloss"></span>
+        <span class="candy-shine"></span>
+      </div>
+    </div>
+
+    <div class="percentage" id="percentageLabel">70%</div>
+
+    <div class="controls">
+      <div class="slider-row">
+        <input type="range" id="progressSlider" min="0" max="100" value="70" class="candy-slider">
+        <input type="number" id="progressInput" min="0" max="100" value="70" class="candy-number">
+      </div>
+      <div class="preset-buttons">
+        <button class="candy-btn" data-value="0">0%</button>
+        <button class="candy-btn" data-value="25">25%</button>
+        <button class="candy-btn" data-value="50">50%</button>
+        <button class="candy-btn" data-value="75">75%</button>
+        <button class="candy-btn" data-value="100">100%</button>
+      </div>
+      <button class="candy-btn animate-btn" id="animateBtn">Animer aléatoirement</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
